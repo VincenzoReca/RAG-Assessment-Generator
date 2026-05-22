@@ -1,0 +1,6 @@
+/Backend/DB/RAG.sqlite.db
+/.env
+/node_modules
+/.next
+/.git
+/Backend/DB/chroma_data/chroma.sqlite3
